@@ -1,0 +1,11 @@
+{
+  "domain": "presence_simulator",
+  "name": "Presence Simulator",
+  "codeowners": ["@Lean724"],
+  "config_flow": true,
+  "documentation": "https://github.com/Lean724/ha-presence-simulator",
+  "integration_type": "helper",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/Lean724/ha-presence-simulator/issues",
+  "version": "0.1.0"
+}

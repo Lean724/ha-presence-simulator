@@ -1,0 +1,28 @@
+{
+  "title": "存在模拟器",
+  "config": {
+    "step": {
+      "user": {
+        "title": "设置存在模拟器",
+        "description": "选择要从 Home Assistant 历史记录中重放的实体。",
+        "data": {
+          "entities": "要模拟的实体",
+          "history_days": "要检查的历史天数",
+          "random_offset_minutes": "随机时间变化"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "存在模拟器选项",
+        "data": {
+          "entities": "要模拟的实体",
+          "history_days": "要检查的历史天数",
+          "random_offset_minutes": "随机时间变化"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Anwesenheitssimulator",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Anwesenheitssimulator einrichten",
+        "description": "Wahle die Entitaten aus, die aus dem Home Assistant Verlauf wiedergegeben werden sollen.",
+        "data": {
+          "entities": "Zu simulierende Entitaten",
+          "history_days": "Zu prufende Verlaufstage",
+          "random_offset_minutes": "Zufallige Zeitabweichung"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Optionen des Anwesenheitssimulators",
+        "data": {
+          "entities": "Zu simulierende Entitaten",
+          "history_days": "Zu prufende Verlaufstage",
+          "random_offset_minutes": "Zufallige Zeitabweichung"
+        }
+      }
+    }
+  }
+}

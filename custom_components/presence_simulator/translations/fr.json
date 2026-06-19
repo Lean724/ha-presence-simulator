@@ -1,0 +1,28 @@
+{
+  "title": "Simulateur de presence",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurer le simulateur de presence",
+        "description": "Selectionnez les entites a rejouer depuis l'historique Home Assistant.",
+        "data": {
+          "entities": "Entites a simuler",
+          "history_days": "Jours d'historique a analyser",
+          "random_offset_minutes": "Variation aleatoire du temps"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options du simulateur de presence",
+        "data": {
+          "entities": "Entites a simuler",
+          "history_days": "Jours d'historique a analyser",
+          "random_offset_minutes": "Variation aleatoire du temps"
+        }
+      }
+    }
+  }
+}

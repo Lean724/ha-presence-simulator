@@ -1,0 +1,28 @@
+{
+  "title": "Simulador de presencia",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurar Simulador de presencia",
+        "description": "Selecciona las entidades que se reproduciran desde el historial de Home Assistant.",
+        "data": {
+          "entities": "Entidades a simular",
+          "history_days": "Dias de historial a revisar",
+          "random_offset_minutes": "Variacion aleatoria de tiempo"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opciones del Simulador de presencia",
+        "data": {
+          "entities": "Entidades a simular",
+          "history_days": "Dias de historial a revisar",
+          "random_offset_minutes": "Variacion aleatoria de tiempo"
+        }
+      }
+    }
+  }
+}

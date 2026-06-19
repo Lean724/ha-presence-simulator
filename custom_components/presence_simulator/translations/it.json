@@ -1,0 +1,28 @@
+{
+  "title": "Simulatore di presenza",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configura Simulatore di presenza",
+        "description": "Seleziona le entita da riprodurre dalla cronologia di Home Assistant.",
+        "data": {
+          "entities": "Entita da simulare",
+          "history_days": "Giorni di cronologia da controllare",
+          "random_offset_minutes": "Variazione casuale del tempo"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opzioni del Simulatore di presenza",
+        "data": {
+          "entities": "Entita da simulare",
+          "history_days": "Giorni di cronologia da controllare",
+          "random_offset_minutes": "Variazione casuale del tempo"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Presence Simulator",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Presence Simulator",
+        "description": "Select the entities to replay from Home Assistant history.",
+        "data": {
+          "entities": "Entities to simulate",
+          "history_days": "History days to inspect",
+          "random_offset_minutes": "Random time variation"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Presence Simulator options",
+        "data": {
+          "entities": "Entities to simulate",
+          "history_days": "History days to inspect",
+          "random_offset_minutes": "Random time variation"
+        }
+      }
+    }
+  }
+}
