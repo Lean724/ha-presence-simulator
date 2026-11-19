@@ -1,6 +1,6 @@
 # Presence Simulator for Home Assistant
 
-Presence Simulator is a HACS custom integration that learns from your Home Assistant history and replays a realistic day across selected lights, switches, media players, and covers while you are away.
+Presence Simulator is a **Home Assistant presence simulation integration** for vacation mode and away-from-home automation. It learns from Home Assistant history and replays realistic activity across selected lights, switches, media players, and covers while you are away.
 
 The integration adds:
 
