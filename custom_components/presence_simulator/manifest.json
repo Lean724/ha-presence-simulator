@@ -1,6 +1,7 @@
 {
   "domain": "presence_simulator",
   "name": "Presence Simulator",
+  "after_dependencies": ["recorder"],
   "codeowners": ["@Lean724"],
   "config_flow": true,
   "documentation": "https://github.com/Lean724/ha-presence-simulator",
